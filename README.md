@@ -110,13 +110,13 @@ You only have to make sure that you select the same path and tick the `overwrite
 
 # Post Installation
 
-## Use root Builder to deploy custom Music and Novus Launcher to your game folder.
+### Use root Builder to deploy custom Music and Novus Launcher to your game folder.
 
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/rootbuilder.gif)
 
 <br/>
 
-## You can check if the deployment was successful by browsing the Virtual folder.
+### You can check if the deployment was successful by browsing the Virtual folder.
 
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/explorevf.gif)
 
