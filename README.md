@@ -1,6 +1,6 @@
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/knightfallnexusjpg.jpg?raw=true)
-# Knightfall: A Wabbajack Mod List for Bannerlord 1.1.5  
-# [MOD LIST](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/load%20order.md)                                         
+# Knightfall: A Wabbajack Mod List for Bannerlord 1.1.5 
+# [MOD LIST](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/load%20order.md)                                     
 ## Knightfall Trailer 
 [![](https://img.youtube.com/vi/K0Cy6O43qAs/0.jpg)](https://www.youtube.com/watch?v=K0Cy6O43qAs)
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
@@ -100,15 +100,27 @@ Press Play!
 
 # Post Installation
 
-## Use root Builder to deploy custom Music and Novus Launcher to your game folder.
+## Use root Builder to deploy custom Music and BLSE Launcher to your game folder.
 
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/rootbuilder.gif)
 
+
+![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
+
 <br/>
 
-## You can check if the deployment was successful by browsing the Virtual folder.
+<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
 
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/explorevf.gif)
+# BLSE Launcher
+## BLSE requires additional steps, open BLSE mods tab and click Import.    
+
+![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/BLSE1.png?raw=true)
+
+<br/>
+
+## Navigate to Knightfall\mods\BLSE Load Order Backup\MyList.bmlist
+
+![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/BLSE2.png?raw=true)
 
 
 
