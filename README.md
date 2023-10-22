@@ -13,8 +13,7 @@ Legal copy of Mount & Blade II Bannerlord `` STEAM VERSION ONLY ``
 No mods in your Modules folder  
 No game file changes, no launcher, no BLSE exe. etc.  
 No Steam Workshop mods, you have to unsubscribe all of them.  
-55 GB of free ssd space.  
-Microsoft .NET Framework 6.0 (You get pointed to it in the Installation process)   
+55 GB of free ssd space.     
 Microsoft Edge Web View 2 is requierd for Wabbajack.  
 ``If you have a fresh Bannerlord installation, which I prefer, run it once and enter the main menu.``    
 Game Language is set to English.  
@@ -83,7 +82,7 @@ In that case you have to wait until Knightfall gets updated.
 <img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
 
 #### Step 4: Start Knightfall  
-[Microsoft .NETFramework 6.0](https://download.visualstudio.microsoft.com/download/pr/85473c45-8d91-48cb-ab41-86ec7abc1000/83cd0c82f0cde9a566bae4245ea5a65b/windowsdesktop-runtime-6.0.16-win-x64.exe)
+
 
 Open Knightfalls folder and navigate to the Knightfall.exe and double-click it.    
 After launching Mod Organizer, press RUN on the right side.  
