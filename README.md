@@ -81,8 +81,7 @@ In that case you have to wait until Knightfall gets updated.
 
 <img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
 
-#### Step 4: Start Knightfall  
-
+#### Step 4: Start Knightfall   
 
 Open Knightfalls folder and navigate to the Knightfall.exe and double-click it.    
 After launching Mod Organizer, press RUN on the right side.  
@@ -114,7 +113,7 @@ Press Play!
 
 <br/>
 
-## Navigate to Knightfall\mods\BLSE Load Order Backup\MyList.bmlist
+## Navigate to Knightfall\mods\BLSE Load Order Backup\Knightfall.bmlist
 
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/BLSE2.png?raw=true)
 
