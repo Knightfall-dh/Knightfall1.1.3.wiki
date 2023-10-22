@@ -74,11 +74,8 @@ In that case you have to wait until Knightfall gets updated.
 #### Step 3: MCM Settings
 [MCM Settings](https://www.nexusmods.com/mountandblade2bannerlord/mods/5451?tab=files)
 
-
-Download MCM-Settings.7z and unzip the file.  
-Copy the config folder into `C:\Users\win10\Documents\Mount and Blade II Bannerlord`   
-Don't forget to back up your files.   
-Confirm, and replace the files, when asked.   
+## Please ignore the MCM Settings part in the installation video, you can import the settings via MCM.
+  
 <br/>
 
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
