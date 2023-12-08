@@ -70,10 +70,13 @@ In that case you have to wait until Knightfall gets updated.
 
 <img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true"> 
 
-#### Step 3: MCM Settings
-[MCM Settings](https://www.nexusmods.com/mountandblade2bannerlord/mods/5451?tab=files)
+#### Step 3: Post Installation  
+Open Knightfalls installation folder and navigate to the Knightfall.exe and double-click it.    
+After launching Mod Organizer, press RUN on the right side. 
+BLSE will start, and you have to switch to the single player mods tab and press import load order.
+You will find the Knightfall.bmlist file in ``Knightfall\mods\BLSE Load Order Backup``
+After import you should close BLSE and Mod Organizer and restart.
 
-## Please ignore the MCM Settings part in the installation video, you can import the settings via MCM.
   
 <br/>
 
@@ -81,30 +84,19 @@ In that case you have to wait until Knightfall gets updated.
 
 <img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
 
-#### Step 4: Start Knightfall   
+#### Step 4: MCM Settings
+You can import the settings zip file in the mod configuration menu, 
+press the little plus icon and open the Knightfall MCM Settings Pack zip file.  
 
-Open Knightfalls folder and navigate to the Knightfall.exe and double-click it.    
-After launching Mod Organizer, press RUN on the right side.  
-Novus Launcher opens.  
-Press Play!  
 <br/>
 
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 
 <img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
 
-# Post Installation
-
-## Use root Builder to deploy custom Music and BLSE Launcher to your game folder.
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/rootbuilder.gif)
-
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 
 <br/>
 
-<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
 
 # BLSE Launcher
 ## BLSE requires additional steps, open BLSE mods tab and click Import.    
