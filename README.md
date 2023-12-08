@@ -119,6 +119,7 @@ press the little plus icon and open the Knightfall MCM Settings Pack zip file.
 # Update Knightfall
 
 ## Before we update, we have to use Root Builder and clear our game files.  
+## ONLY REQUIRED IF YOU USE VERSION PRIOR TO 1.1.6.1
 
 <br/>
 
