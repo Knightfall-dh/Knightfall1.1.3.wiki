@@ -68,7 +68,7 @@ In that case you have to wait until Knightfall gets updated.
 
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 
-<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true"> 
+<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">   
 
 #### Step 3: Post Installation  
 Open Knightfalls installation folder and navigate to the Knightfall.exe and double-click it.    
