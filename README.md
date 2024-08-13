@@ -1,5 +1,5 @@
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/knightfallnexusjpg.jpg?raw=true)
-# Knightfall: A Wabbajack Mod List for Bannerlord 1.2.9  
+# Knightfall: A Wabbajack Mod List for Bannerlord 1.2.11  
 # [MOD LIST](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/load%20order.md)                                     
 ## Knightfall Trailer 
 [![](https://img.youtube.com/vi/K0Cy6O43qAs/0.jpg)](https://www.youtube.com/watch?v=K0Cy6O43qAs)
@@ -117,13 +117,6 @@ press the little plus icon and open the Knightfall MCM Settings Pack zip file.
 <img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true"> 
 
 # Update Knightfall
-
-## Before we update, we have to use Root Builder and clear our game files.  
-## ONLY REQUIRED IF YOU USE VERSION PRIOR TO 1.1.6.1
-
-<br/>
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/clear.gif)
 
 <br/>
 
