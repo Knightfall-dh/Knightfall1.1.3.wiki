@@ -169,15 +169,11 @@ All the mod authors with their amazing Work, without you I would have quit Banne
 The list would be too long, but here are some honorable mentions.  
 <img align="right" width="250" height="300" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
 <br/>
-Lemmy1916 for Europe Campaign Map.        
-Yannis for Anno Domini 1259.    
-Purpulez for POC color randomizer.  
-Sir Humphrey Appleby for PocTempEdition.  
-Vendorayne for Bandits_Nation.  
-ShutUpMalfoy for Raise your Banner.  
+
+Bubu and his amazing work on Anno Domini 1259          
+M for checking stuff out and play testing
 The Wabbajack Team on Discord.    
-Kezyma for Root Builder.    
-And all the Wabbajack authors, from who I copied Text passages from.  
+Kezyma for Root Builder.     
  
 Music: 
 Templars On The Mount by Vocum Primitiva is licensed under a Creative Commons License.  
