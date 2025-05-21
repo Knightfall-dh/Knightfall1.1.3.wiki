@@ -108,6 +108,13 @@ press the little plus icon and open the Knightfall MCM Settings Pack zip file.
 
 <img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
 
+# **Video Installation Guide **   
+(outdated but might help)  
+
+[![](https://img.youtube.com/vi/etIDSlsbhvU/0.jpg)](https://www.youtube.com/watch?v=etIDSlsbhvU) 
+![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
+
+
 
 <br/>
 
