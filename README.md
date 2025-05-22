@@ -1,202 +1,200 @@
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/knightfallnexusjpg.jpg?raw=true)
-# Knightfall: A Wabbajack Mod List for Bannerlord 1.2.12  
+<p align="center">
+  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/knightfallnexusjpg.jpg?raw=true">
+</p>
+
+# Knightfall: A Wabbajack Mod List for Bannerlord 1.2.12
+
+---
 
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
-# Pre Installation  
-<img align="right" width="250" height="300" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true"> 
+# Pre-Installation
 
-### TO-DO-LIST  
-
-- Legal copy of Mount & Blade II Bannerlord `` STEAM VERSION ONLY ``   
-- No mods in your Modules folder  
-- No game file changes, no launcher, no BLSE exe, no ReShade etc.  
-- No Steam Workshop mods, you have to unsubscribe all of them.  
-- 65 GB of free ssd space.   
-- Game Language is set to English.    
-``If you have a fresh Bannerlord installation, which I prefer, run it once and enter the main menu.``    
-  
-<br/>
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png) 
-# **Installation Guide**  
-
-<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true"> 
-
-#### Step 1: Wabbajack
-<br/>
-
-  
-Around 65 GB of free space is needed for Knightfall.  
-Here we create a new empty Folder called Wabbajack.  
-Create the folder near the root level of your drive.  
-For example: `D:/moddedgames/Wabbajack`     
-Go to [Wabbajack.org](https://www.wabbajack.org) and press download.   
-Copy the Wabbajack.exe into the new empty Folder, and Install it.  
-After successfully launching Wabbajack head over to Settings and log into your Nexus account.
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/wj_setting.png)
- 
-<br/>
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
-
-<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true"> 
-
-#### Step 2: Knightfall 
- <br/>
-
-Create a new empty Folder called Knightfall. `D:\moddedgames\Knightfall`  
-Download the Knightfall.wabbajack file and unzip it.  
-Open the Wabbajack API and go to "Browse lists" and click "Install from disk"
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/wj_install_disk.png)
-
-<br/>
-
-Point Wabbajack to the Knightfall.wabbajack file and press Open.  
-Add the Installation location and point Wabbajack to the empty Knightfall folder.  
-The Download location should automatically fill in.
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/wj_location.png)
-
- 
-  
-Press the Install button.  
-   
-Wabbajack will point you to different downloads on Nexus.  
-Estimated download time for Knightfall is 3.5 hours with 3mb/s  
-Close Knightfall.wabbajack after Installation. 
-<br/>
-```
-
-Troubleshoot Knightfall
-There are many reasons why Wabbajack is failing. 
-First, you should close Knightfall.wabbajck and rerun it.  
-Wabbajack will pick up where you left, so no progress will be lost.  
-If some mod files get deleted, you will get an error massage. 
-In that case you have to wait until Knightfall gets updated.
-
-```
-<br/>
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
-
-<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">   
-
-#### Step 3: Post Installation  
-<br/>
-
-Open Knightfalls installation folder and navigate to the Knightfall.exe and double-click it.    
-After launching Mod Organizer, press RUN on the right side.  
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/start.gif)  
-
-<br/>
-
-BLSE will start, switch to the single player mods tab and press import load order.  
-You will find the Knightfall.bmlist file in ``Knightfall\mods\BLSE Load Order Backup``
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/import_blse.gif) 
-
-After import you should close BLSE and Mod Organizer and restart.
-
-  
-<br/>
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
-
-<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
-
-#### Step 4: MCM Settings
-<br/>
-
-Import `Knightfall\mods\BLSE_Load_Order_Backup\BLSE_Load_Order_Backup\Knightfall_mcm.zip` file into the mod configuration menu.  
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/mcm_import.gif) 
-
-<br/>
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
-
-<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
-
-# **Video Installation Guide **   
-(outdated but might help)  
-
-[![](https://img.youtube.com/vi/etIDSlsbhvU/0.jpg)](https://www.youtube.com/watch?v=etIDSlsbhvU) 
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
-
-
-
-<br/>
-
-
-# BLSE Launcher
-## BLSE requires additional steps, open BLSE mods tab and click Import.    
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/BLSE1.png?raw=true)
-
-<br/>
-
-## Navigate to Knightfall\mods\BLSE Load Order Backup\Knightfall.bmlist
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/BLSE2.png?raw=true)
-
-
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
-
-
-<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true"> 
-
-# Update Knightfall
-
-<br/>
-
-Wabbajack will delete all files that are not part of the Modlist when updating!  
-This means that any additional mods you have installed on top of the Modlist will be deleted.  
-Your downloads folder will not be touched!  
-Updating is like installing.  
-You only have to make sure that you select the same path and tick the `overwrite existing Modlist` button.  
-
-<img align="right" width="550" height="300" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/overrite.png?raw=true">  
-
-
-
-##### You probably have to start a new game after updating.
-
-
-
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
-### Uninstall:
-- Delete Knightfall Folder
-- Delete Wabbajack Folder   
-- Go to `%appdata%` and delete Wabbajack.
-- Let Steam verify your game files  
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
-### Credits:  
-All the mod authors with their amazing Work, without you I would have quit Bannerlord ages ago.   
-The list would be too long, but here are some honorable mentions.  
 <img align="right" width="250" height="300" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
-<br/>
 
-Bubu and his amazing work on Anno Domini 1259          
-M for checking stuff out and play testing
-The Wabbajack Team on Discord.    
-Kezyma for Root Builder.     
- 
-Music: 
-Templars On The Mount by Vocum Primitiva is licensed under a Creative Commons License.  
-(CC BY-NC-SA 3.0)  
+### ✅ To-Do List:
+
+- Legal copy of **Mount & Blade II: Bannerlord** (**Steam version only**)  
+- No mods in your `Modules` folder  
+- No game file changes (no launcher, BLSE EXE, ReShade, etc.)  
+- No Steam Workshop mods — **unsubscribe from all**  
+- 65 GB of free SSD space  
+- Game language set to **English**  
+
+> 💡 **Tip:** If you have a fresh Bannerlord install (recommended), launch it once and enter the main menu.
+
+---
+
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
-### Used Tools:
+# Installation Guide
 
-    Mod Organizer 2 (2.5)
-    Wabbajack
-    Root Builder
-    Resource Hacker
-    dnSpy
-    Paint.net
-    7-zip
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)   
+---
 
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/Knightfallnexusbanner.jpg?raw=true)
+
+
+## Step 1: Wabbajack  
+You’ll need around **65 GB** of free space.  
+
+<img align="left" width="40" height="90" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">  
+
+1. Create an empty folder, e.g., `D:/moddedgames/Wabbajack`  
+2. Download [Wabbajack](https://www.wabbajack.org)  
+3. Place `Wabbajack.exe` in the folder and run it  
+4. Go to **Settings** and log into your **Nexus** account  
+
+<p align="center">
+  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/wj_setting.png">
+</p>
+
+---
+
+## Step 2: Install Knightfall
+
+<img align="left" width="40" height="115" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
+
+1. Create another folder, e.g., `D:/moddedgames/Knightfall`  
+2. Download and unzip the `Knightfall.wabbajack` file  
+3. Open Wabbajack → *Browse Lists* → *Install from Disk*  
+4. Point to the `.wabbajack` file → Set **installation** and **download** locations  
+5. Click **Install**
+
+<p align="center">
+  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/wj_install_disk.png">
+  <br/>
+  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/wj_location.png">
+</p>
+
+Estimated download time: **~3.5 hours at 3MB/s**  
+After install, close Wabbajack.
+
+---
+
+## Troubleshooting
+
+If Wabbajack fails:
+
+- Close Knightfall.wabbajack and restart it  
+- It will resume automatically — no progress lost  
+- If files were deleted, you’ll need to wait for an update  
+  
+
+---
+
+## Step 3: Post-Installation
+
+<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
+
+1. Navigate to `Knightfall\Knightfall.exe` and launch it  
+2. In **Mod Organizer 2**, press **RUN**  
+
+<p align="center">
+  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/start.gif">
+</p>
+
+<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
+
+3. BLSE will start. Switch to **Single Player Mods** tab and click **Import Load Order**  
+4. Select: `Knightfall\mods\BLSE Load Order Backup\Knightfall.bmlist`  
+
+<p align="center">
+  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/import_blse.gif">
+</p>
+
+Restart BLSE and Mod Organizer after importing.
+
+---
+
+## Step 4: MCM Settings
+
+<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
+
+Import the file:  
+`Knightfall\mods\BLSE_Load_Order_Backup\Knightfall_mcm.zip`  
+via the **Mod Configuration Menu** (MCM).
+
+<p align="center">
+  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/mcm_import.gif">
+</p>
+
+---
+
+## Video Installation Guide  
+*(outdated, but may still help)*
+
+[![Watch on YouTube](https://img.youtube.com/vi/etIDSlsbhvU/0.jpg)](https://www.youtube.com/watch?v=etIDSlsbhvU)
+
+---
+
+## BLSE Launcher
+
+In BLSE → Mods tab → click **Import**
+
+<p align="center">
+  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/BLSE1.png?raw=true">
+</p>
+
+Navigate to:  
+`Knightfall\mods\BLSE Load Order Backup\Knightfall.bmlist`
+
+<p align="center">
+  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/BLSE2.png?raw=true">
+</p>
+
+---
+
+## Update Knightfall
+
+
+- Wabbajack **deletes all non-list files** when updating  
+- Extra mods = deleted  
+- Downloads are preserved  
+- Use the **same install path** and tick **overwrite existing modlist**  
+- You may need to **start a new game** afterward
+
+---
+
+## Uninstall
+
+- Delete **Knightfall** folder  
+- Delete **Wabbajack** folder  
+- Delete `Wabbajack` from `%appdata%`  
+- Let **Steam** verify your game files
+
+---
+
+## Credits
+
+> Without all the incredible mod authors, I'd have quit Bannerlord ages ago.  
+
+<img align="right" width="250" height="300" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
+
+- Bubu – *Anno Domini 1259*  
+- M – testing and QA  
+- The Wabbajack Discord team  
+- Kezyma – *Root Builder*  
+
+
+
+---
+
+## Tools Used
+
+- Mod Organizer 2 (2.5)  
+- Wabbajack  
+- Root Builder  
+- Resource Hacker  
+- dnSpy  
+- Paint.NET  
+- 7-Zip
+
+---
+
+<p align="center">
+  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/Knightfallnexusbanner.jpg?raw=true">
+</p>
+
+
+
+
+
 
 
