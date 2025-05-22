@@ -28,7 +28,7 @@
 
 
 
-## Step 1: Wabbajack  
+## 🪄Step 1: Wabbajack  
 You’ll need around **65 GB** of free space.  
 
 <img align="left" width="40" height="90" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">  
@@ -44,7 +44,7 @@ You’ll need around **65 GB** of free space.
 
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 
-## Step 2: Install Knightfall
+## ⚔️Step 2: Install Knightfall
 
 <img align="left" width="40" height="115" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
 
@@ -66,7 +66,7 @@ Estimated download time: **~3.5 hours at 3MB/s**
 After install, close Wabbajack.
 
 
-### Troubleshooting
+### ❓Troubleshooting
 
 If Wabbajack fails:
 
@@ -76,7 +76,7 @@ If Wabbajack fails:
   
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 
-## Step 3: Post-Installation
+## 📜Step 3: Post-Installation
 
 <img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
 
@@ -100,7 +100,7 @@ Restart BLSE and Mod Organizer after importing.
 
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 
-## Step 4: MCM Settings
+## 🔨Step 4: MCM Settings
 
 <img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
 
