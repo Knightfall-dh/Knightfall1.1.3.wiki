@@ -2,9 +2,8 @@
   <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/knightfallnexusjpg.jpg?raw=true">
 </p>
 
-# Knightfall: A Wabbajack Mod List for Bannerlord 1.2.12
+# Knightfall: A [Wabbajack](https://www.nexusmods.com/site/mods/403) Mod List for Bannerlord 1.2.12
 
----
 
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 # Pre-Installation
@@ -22,12 +21,10 @@
 
 > 💡 **Tip:** If you have a fresh Bannerlord install (recommended), launch it once and enter the main menu.
 
----
 
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 # Installation Guide
 
----
 
 
 
@@ -45,7 +42,7 @@ You’ll need around **65 GB** of free space.
   <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/wj_setting.png">
 </p>
 
----
+![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 
 ## Step 2: Install Knightfall
 
@@ -58,15 +55,16 @@ You’ll need around **65 GB** of free space.
 5. Click **Install**
 
 <p align="center">
-  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/wj_install_disk.png">
+  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/wj_install_disk.png" width="800">
+
   <br/>
-  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/wj_location.png">
+
+  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/wj_location.png" width="800">
 </p>
 
 Estimated download time: **~3.5 hours at 3MB/s**  
 After install, close Wabbajack.
 
----
 
 ## Troubleshooting
 
@@ -76,8 +74,7 @@ If Wabbajack fails:
 - It will resume automatically — no progress lost  
 - If files were deleted, you’ll need to wait for an update  
   
-
----
+![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 
 ## Step 3: Post-Installation
 
@@ -101,7 +98,7 @@ If Wabbajack fails:
 
 Restart BLSE and Mod Organizer after importing.
 
----
+![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 
 ## Step 4: MCM Settings
 
@@ -115,14 +112,12 @@ via the **Mod Configuration Menu** (MCM).
   <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/mcm_import.gif">
 </p>
 
----
 
 ## Video Installation Guide  
 *(outdated, but may still help)*
 
 [![Watch on YouTube](https://img.youtube.com/vi/etIDSlsbhvU/0.jpg)](https://www.youtube.com/watch?v=etIDSlsbhvU)
 
----
 
 ## BLSE Launcher
 
@@ -139,7 +134,40 @@ Navigate to:
   <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/BLSE2.png?raw=true">
 </p>
 
+![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
+
+# ReShade Presets
+
+Knightfall includes optional ReShade support. Three visual styles are available — each tuned for medieval lighting and tone:
+
 ---
+
+### 🎨 1. **The Real Slim Shader: Neutral**
+A simple Preset, adds depth to the shadows + Colourfulness & fake HDR.
+
+
+---
+
+### 🌅 3. **Native Plus Reshade: Warm**
+Includes color grading, better bloom for softer image, and cinematic blacks while retaining the visible night time.
+For a better experience make sure you enable the Vignette effect from either the Novus launcher or the BLSE launcher.
+
+
+---
+
+### ❄️ 2. **ARTEMIS - A ReShade Preset: Cold**
+A colder preset enhanced ambient occlusion, bloom, color correction.
+
+
+---
+
+### 📌 How to Use
+
+- ReShade is bundled with the modlist.
+- Activate the one you like in Mod Organizer
+
+
+![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 
 ## Update Knightfall
 
@@ -150,7 +178,6 @@ Navigate to:
 - Use the **same install path** and tick **overwrite existing modlist**  
 - You may need to **start a new game** afterward
 
----
 
 ## Uninstall
 
@@ -159,7 +186,6 @@ Navigate to:
 - Delete `Wabbajack` from `%appdata%`  
 - Let **Steam** verify your game files
 
----
 
 ## Credits
 
