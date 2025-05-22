@@ -89,10 +89,10 @@ After launching Mod Organizer, press RUN on the right side.
 
 <br/>
 
-BLSE will start, switch to the single player mods tab and press import load order.
+BLSE will start, switch to the single player mods tab and press import load order.  
 You will find the Knightfall.bmlist file in ``Knightfall\mods\BLSE Load Order Backup``
 
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/start.gif) 
+![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/import_blse.gif) 
 
 After import you should close BLSE and Mod Organizer and restart.
 
