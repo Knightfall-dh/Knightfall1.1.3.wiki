@@ -99,7 +99,7 @@ After import you should close BLSE and Mod Organizer and restart.
 #### Step 4: MCM Settings
 <br/>
 
-Import `Knightfall\mods\BLSE_Load_Order_Backup\BLSE_Load_Order_Backup\Knightfall_mcm.zip` file into the mod configuration menu,
+Import `Knightfall\mods\BLSE_Load_Order_Backup\BLSE_Load_Order_Backup\Knightfall_mcm.zip` file into the mod configuration menu.  
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/mcm_import.gif) 
 
 <br/>
