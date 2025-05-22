@@ -84,9 +84,16 @@ In that case you have to wait until Knightfall gets updated.
 <br/>
 
 Open Knightfalls installation folder and navigate to the Knightfall.exe and double-click it.    
-After launching Mod Organizer, press RUN on the right side. 
-BLSE will start, and you have to switch to the single player mods tab and press import load order.
+After launching Mod Organizer, press RUN on the right side.  
+![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/start.gif)  
+
+<br/>
+
+BLSE will start, switch to the single player mods tab and press import load order.
 You will find the Knightfall.bmlist file in ``Knightfall\mods\BLSE Load Order Backup``
+
+![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/start.gif) 
+
 After import you should close BLSE and Mod Organizer and restart.
 
   
