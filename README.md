@@ -112,6 +112,7 @@ via the **Mod Configuration Menu** (MCM).
   <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/mcm_import.gif">
 </p>
 
+![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 
 ## Video Installation Guide  
 *(outdated, but may still help)*
