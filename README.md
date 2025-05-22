@@ -66,7 +66,7 @@ Estimated download time: **~3.5 hours at 3MB/s**
 After install, close Wabbajack.
 
 
-## Troubleshooting
+### Troubleshooting
 
 If Wabbajack fails:
 
