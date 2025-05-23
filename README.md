@@ -151,7 +151,7 @@ A simple Preset, adds depth to the shadows + Colourfulness & fake HDR.
 
 ### 🌅 3. **Native Plus Reshade: Warm**
 Includes color grading, better bloom for softer image, and cinematic blacks while retaining the visible night time.
-For a better experience make sure you enable the Vignette effect from either the Novus launcher or the BLSE launcher.
+For a better experience make sure you enable the Vignette effect from BLSE launcher.
 
 
 ---
