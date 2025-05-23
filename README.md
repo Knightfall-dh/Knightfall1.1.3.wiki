@@ -28,7 +28,7 @@
 
 
 
-## 🪄Step 1: Wabbajack  
+## 👑Step 1: Wabbajack  
 You’ll need around **65 GB** of free space.  
 
 <img align="left" width="40" height="90" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">  
