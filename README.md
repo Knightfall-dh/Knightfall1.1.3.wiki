@@ -87,30 +87,7 @@ If Wabbajack fails:
   <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/start.gif">
 </p>
 
-<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
 
-3. BLSE will start. Switch to **Single Player Mods** tab and click **Import Load Order**  
-4. Select: `Knightfall\mods\BLSE Load Order Backup\Knightfall.bmlist`  
-
-<p align="center">
-  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/import_blse.gif">
-</p>
-
-Restart BLSE and Mod Organizer after importing.
-
-![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
-
-## 🔨Step 4: MCM Settings
-
-<img align="left" width="40" height="60" src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/splash.png?raw=true">
-
-Import the file:  
-`Knightfall\mods\BLSE_Load_Order_Backup\Knightfall_mcm.zip`  
-via the **Mod Configuration Menu** (MCM).
-
-<p align="center">
-  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/mcm_import.gif">
-</p>
 
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 
@@ -120,20 +97,7 @@ via the **Mod Configuration Menu** (MCM).
 [![Watch on YouTube](https://img.youtube.com/vi/etIDSlsbhvU/0.jpg)](https://www.youtube.com/watch?v=etIDSlsbhvU)
 
 
-## BLSE Launcher
 
-In BLSE → Mods tab → click **Import**
-
-<p align="center">
-  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/BLSE1.png?raw=true">
-</p>
-
-Navigate to:  
-`Knightfall\mods\BLSE Load Order Backup\Knightfall.bmlist`
-
-<p align="center">
-  <img src="https://github.com/Knightfall-dh/Knightfall1.1.3/blob/main/images/BLSE2.png?raw=true">
-</p>
 
 ![](https://github.com/Knightfall-dh/Knightfall1.1.3/raw/main/images/paragraph.png)
 
